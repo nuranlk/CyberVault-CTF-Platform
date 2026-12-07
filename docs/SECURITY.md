@@ -11,6 +11,6 @@
 
 ## Publication review — December 4, 2026
 
-The current portfolio tree excludes the historical database, live environment files and original private report. The [offline CI run](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/runs/47350976918) passed all 10 control-plane regression tests and syntax checks. Docker bind-address overrides remain a configuration risk; use loopback or a verified isolated lab address only. Actual service isolation, dependency vulnerability auditing and production hardening have not been established. This is a limited repository review, not a security certification.
+The current portfolio tree excludes the historical database, live environment files and original private report. The [offline CI run](https://github.com/nuranlk/CyberVault-CTF-Platform/actions/runs/47350976918) passed all 10 control-plane regression tests and syntax checks. Docker bind-address overrides remain a configuration risk; use loopback or a verified isolated lab address only. Actual service isolation, dependency vulnerability auditing and production hardening have not been established. This is a limited repository review, not a security certification.
 
 Original group repository was not modified. Prior upstream history may contain old database files; their absence from this independent snapshot does not erase them upstream.

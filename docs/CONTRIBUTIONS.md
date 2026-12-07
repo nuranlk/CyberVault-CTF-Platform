@@ -8,7 +8,7 @@ A five-member academic group developed CyberVault for IE3132 Penetration Testing
 | Member 2 | CV-01 and CV-02 challenge design |
 | Member 3 | CV-04 and CV-05 challenge design |
 | Member 4 | CV-03 and CV-06 challenge design |
-| Member 5 (NuranD-git) | Integration, testing and documentation |
+| Member 5 (nuranlk, formerly NuranD-git) | Integration, testing and documentation |
 
 The group report (pp. 10, 13 and 20) documents Member 5's CV-01 downloadable package preparation, end-to-end CV-01 test, reset procedure, testing and risk tables, contribution matrix and consistency review.
 

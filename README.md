@@ -41,7 +41,7 @@ Intended architecture; isolation and full end-to-end behavior have not been reva
 
 ## My contribution
 
-**NuranD-git — Integration, Testing & Documentation (Member 5)**
+**[nuranlk](https://github.com/nuranlk) (formerly NuranD-git) — Integration, Testing & Documentation (Member 5)**
 
 - Prepared the CV-01 downloadable challenge package, performed its documented end-to-end test and documented recovery from a clean master image.
 - Created the testing and risk tables, contribution matrix and appendix structure.
@@ -66,9 +66,9 @@ Python, Flask, SQLite, HTML/CSS/JavaScript, Docker Compose, Ubuntu Server, Kali 
 
 ## Automated validation
 
-[![Offline validation](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml/badge.svg)](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml)
+[![Offline validation](https://github.com/nuranlk/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml/badge.svg)](https://github.com/nuranlk/CyberVault-CTF-Platform/actions/workflows/offline-validation.yml)
 
-On December 4, 2026, the [verified CI run](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/runs/47350976918) passed all 10 offline control-plane regression tests, Python compilation checks and shell syntax checks. These tests use temporary databases and Flask's test client without deploying vulnerable services. See [testing evidence](docs/TESTING.md) for the scope and outstanding checks. The standalone PDF documents the earlier portfolio snapshot; this README and testing document record the subsequent CI results.
+On December 4, 2026, the [verified CI run](https://github.com/nuranlk/CyberVault-CTF-Platform/actions/runs/47350976918) passed all 10 offline control-plane regression tests, Python compilation checks and shell syntax checks. These tests use temporary databases and Flask's test client without deploying vulnerable services. See [testing evidence](docs/TESTING.md) for the scope and outstanding checks. The standalone PDF documents the earlier portfolio snapshot; this README and testing document record the subsequent CI results.
 
 ## Implementation status
 
@@ -78,3 +78,5 @@ The group report documents six challenge designs, early environment setup and CV
 
 Original collaborative project: [ChamikaR04/CTF_Box](https://github.com/ChamikaR04/CTF_Box). Portfolio snapshot based on [master commit 6c81406](https://github.com/ChamikaR04/CTF_Box/commit/6c814063f799d60278e51b814ed680c1de346a18), with team redistribution permission confirmed by the portfolio maintainer. Original team history remains upstream; this independent copy excludes old databases and private assignment material. Portfolio changes include configurable lab credentials, loopback defaults, offline fonts, protected artifact storage and an internal Docker network. No new open-source license is asserted.
 
+
+Account name note: the portfolio maintainer changed their GitHub username from `NuranD-git` to `nuranlk` on December 7, 2026. Dated reports and original commit evidence retain their historical attribution; the current profile is [nuranlk](https://github.com/nuranlk).

@@ -24,7 +24,7 @@ Run `python -m unittest discover -s tests -v` after installing the declared requ
 
 ## Verified CI evidence — December 4, 2026
 
-- [Successful workflow run 47350976918](https://github.com/NuranD-git/CyberVault-CTF-Platform/actions/runs/47350976918), source commit `f3f3c3774313280458b7e6b84f185c96245841b4`.
+- [Successful workflow run 47350976918](https://github.com/nuranlk/CyberVault-CTF-Platform/actions/runs/47350976918), source commit `f3f3c3774313280458b7e6b84f185c96245841b4`.
 - 10 tests executed, 10 passed, 0 failed; reported test duration 1.869 seconds.
 - Python 3.11 environment and dependency installation succeeded; both application modules and the test suite compiled, and both shell scripts passed syntax checks.
 - Covered: database initialization, authenticated route restrictions, registration and password hashing, login/logout, stage gating, flag validation and duplicate score prevention, hint deduction, scoreboard, artifact access and graceful handling of the excluded CV-05 image.
